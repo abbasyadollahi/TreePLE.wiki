@@ -11,7 +11,7 @@ Unit, integration, and system tests were performed as specified in [Deliverable 
 
 * **Integration Testing**
 
-   Since the Web application has more functionality than the Android application, most of the integration testing was performed on the Web application. The main things that were tested were the error handling and the functionalities of each use case that was implemented. A more detailed description of test cases that were performed can be viewed in the [Deliverable 3](Documents/Deliverable3.pdf) under the [[Documents|Documents]] folder.  
+   Since the Web application has more functionality than the Android application, most of the integration testing was performed on the Web application. The main things that were tested were the error handling and the functionalities of each use case that was implemented. A more detailed description of test cases that were performed can be viewed in the [Deliverable 3](Documents/Deliverable3.pdf) under the [Documents](Documents) folder.  
 
 * **System Testing**
 
