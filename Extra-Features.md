@@ -1,7 +1,7 @@
 # Project-wide Features
 * **User Login**
 
-When the user first opens the TreePLE mobile application, the first screens he encounters is the login screen. He can either sign in if he already has an account, or he can register for one. Additionally, he can change his password. For the Web frontend, the user must click on the TreePLE logo to show the login and signup options. 
+   When the user first opens the TreePLE mobile application, the first screens he encounters is the login screen. He can either sign in if he already has an account, or he can register for one. Additionally, he can change his password. For the Web frontend, the user must click on the TreePLE logo to show the login and signup options. 
 
 <p align="center">
 <img src="https://github.com/TreePLE/blob/master/Images/FirstScreen.png" width="250">
@@ -11,9 +11,9 @@ When the user first opens the TreePLE mobile application, the first screens he e
 
 * **Resident & Scientist Registration**
 
-The first screenshot shows the resident registration menu. The user must create a username, a password, and enter his postal code.
+   The first screenshot shows the resident registration menu. The user must create a username, a password, and enter his postal code.
    
-The second screenshot shows the scientist registration menu. The scientist must create a username, a password, enter his postal code, and most importantly enter the access key only known to scientists.
+   The second screenshot shows the scientist registration menu. The scientist must create a username, a password, enter his postal code, and most importantly enter the access key only known to scientists.
 
 <p align="center">
 <img src="https://github.com/TreePLE/blob/master/Images/SignUpResident.png" width="250">
