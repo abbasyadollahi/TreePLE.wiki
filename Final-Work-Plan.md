@@ -1,6 +1,6 @@
 This is the latest Work Plan containing all the weekly tasks done by every team member, including hours worked and the project iterations.
 
-For all the previous iterations of the Work Plan, they can be found in the [Documents/Work Plan](Documents) path of the git repository.
+For all the previous iterations of the Work Plan, they can be found in the [Documents/Work Plan](../blob/master/Documents) path of the git repository.
 
 ***
 
