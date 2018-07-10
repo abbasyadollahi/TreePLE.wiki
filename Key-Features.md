@@ -13,7 +13,7 @@ The functionality for planting trees is implemented on both the Android and Web 
 
 ### Web
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Web/PlantTree.png" width="450">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Web/PlantTree.png" width="450">
 </p>
 
 ## Cutting Down Trees
@@ -22,14 +22,14 @@ Similarly to planting trees, this is implemented on both the Android and Web fro
 
 ### Android
 <p align="center">
-<img src="https://github.mcgill.ca/ECSE321-2018-Winter/Project-11/blob/master/Images/Android/ViewTree.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Android/ViewTree.png" width="250">
 </p>
 
 ***
 
 ### Web
 <p align="center">
-<img src="https://github.mcgill.ca/ECSE321-2018-Winter/Project-11/blob/master/Images/Web/ViewTree.png" width="450">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Web/ViewTree.png" width="450">
 </p>*
 
 ## Updating Other Trees
@@ -38,14 +38,14 @@ Users who are scientists can update attributes for any tree on both the Android 
 
 ### Android
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Android/UpdateTree.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Android/UpdateTree.png" width="250">
 </p>
 
 ***
 
 ### Web
 <p align="center">
-<img src="https://github.ca/TreePLE/blob/master/Images/Web/UpdateTree.png" width="450">
+<img src="https://github.ca/theGirrafish/TreePLE/blob/master/Images/Web/UpdateTree.png" width="450">
 </p>
 
 # Sustainability Attributes
@@ -54,7 +54,7 @@ The Web frontend supports displaying calculated sustainability attributes from t
 
 ### Web
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Web/Attributes.png" width="800">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Web/Attributes.png" width="800">
 </p>
 
 # Forecasting
@@ -63,5 +63,5 @@ Forecasting is supported on the Web frontend. When the scientist signs in, he ca
 
 ### Web
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Web/Forecast.png" width="600">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Web/Forecast.png" width="600">
 </p>
