@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/treeple_logo.png" width="400">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/TreepleLogo.png" width="400">
 </p>
 
 At its core, the TreePLE system allows a user to manage trees in an urban environment. It also enables calculation of important sustainability attributes and the creation of forecasts for what-if scenarios. 
