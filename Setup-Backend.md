@@ -15,7 +15,7 @@ gradle build
 ```
 
 ### Deploy
-Run deployment [script](TreePLE-Spring/deployment/deploy.sh).
+Run deployment [script](../blob/master/TreePLE-Spring/deployment/deploy.sh).
 
 ```bash
 cd deployment/
