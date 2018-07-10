@@ -16,5 +16,5 @@
 * [[Team Members|Team-Members]]
 
 **PROJECT MANAGEMENT**
-* [[Final Work Plan|Final-Work-Plan]]
+* [[Work Plans|Work-Plans]]
 * [[Meetings|Meetings]]
