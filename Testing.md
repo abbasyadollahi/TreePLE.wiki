@@ -1,5 +1,5 @@
 ## Testing of Applications
-Unit, integration, and system tests were performed as specified in [Deliverable 3](Documents/Deliverable3.pdf) on our application to ensure that our system performed as planned and so that maximum coverage was achieved. Most Android functionalities were also implemented on the web application, so most of our integration testing was performed on the web application.  
+Unit, integration, and system tests were performed as specified in [Deliverable 3](../blob/master/Documents/Deliverable3.pdf) on our application to ensure that our system performed as planned and so that maximum coverage was achieved. Most Android functionalities were also implemented on the web application, so most of our integration testing was performed on the web application.  
  
 * **Unit Testing**
 
@@ -11,8 +11,8 @@ Unit, integration, and system tests were performed as specified in [Deliverable 
 
 * **Integration Testing**
 
-   Since the Web application has more functionality than the Android application, most of the integration testing was performed on the Web application. The main things that were tested were the error handling and the functionalities of each use case that was implemented. A more detailed description of test cases that were performed can be viewed in the [Deliverable 3](Documents/Deliverable3.pdf) under the [Documents](Documents) folder.  
+   Since the Web application has more functionality than the Android application, most of the integration testing was performed on the Web application. The main things that were tested were the error handling and the functionalities of each use case that was implemented. A more detailed description of test cases that were performed can be viewed in the [Deliverable 3](../blob/master/Documents/Deliverable3.pdf) under the [Documents](../blob/master/Documents) folder.  
 
 * **System Testing**
 
-   At the system level, our two frontends were tested thoroughly after each new iteration of source code. Due to the size of the system, it is difficult to measure the exact system test coverage, though it is believed that the coverage on all platforms was approximately 70%. A list of system test cases can be seen in the Documents folder in the [Deliverable 3](Documents/Deliverable3.pdf) file.
+   At the system level, our two frontends were tested thoroughly after each new iteration of source code. Due to the size of the system, it is difficult to measure the exact system test coverage, though it is believed that the coverage on all platforms was approximately 70%. A list of system test cases can be seen in the Documents folder in the [Deliverable 3](../blob/master/Documents/Deliverable3.pdf) file.
