@@ -45,7 +45,7 @@ Users who are scientists can update attributes for any tree on both the Android 
 
 ### Web
 <p align="center">
-<img src="https://github.ca/theGirrafish/TreePLE/blob/master/Images/Web/UpdateTree.png" width="450">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Web/UpdateTree.png" width="450">
 </p>
 
 # Sustainability Attributes
