@@ -1,8 +1,8 @@
 The process for building and deploying the backend service is outlined on this page.
 
 ### Dependencies
-* Gradle to build the service.
-* Apache Tomcat to run the service on a separate server.
+* [Gradle](https://gradle.org/)
+* [Apache Tomcat](tomcat.apache.org/)
 
 **Note:** Users wishing to test the service can simply install the Spring plugin for Eclipse and run it that way.
 
