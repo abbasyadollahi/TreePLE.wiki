@@ -30,7 +30,7 @@ Similarly to planting trees, this is implemented on both the Android and Web fro
 ### Web
 <p align="center">
 <img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Web/ViewTree.png" width="450">
-</p>*
+</p>
 
 ## Updating Other Trees
 
@@ -48,7 +48,7 @@ Users who are scientists can update attributes for any tree on both the Android 
 <img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Web/UpdateTree.png" width="450">
 </p>
 
-# Sustainability Attributes
+## Sustainability Attributes
 
 The Web frontend supports displaying calculated sustainability attributes from the backend service. The four sustainability attributes are: biodiversity index, storm water interception, CO2 sequestration and energy conservation. Every single attribute is used to compute the total cost it would help save the community, and is displayed on the frontend as well.
 
@@ -57,7 +57,7 @@ The Web frontend supports displaying calculated sustainability attributes from t
 <img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Web/Attributes.png" width="800">
 </p>
 
-# Forecasting
+## Forecasting
 
 Forecasting is supported on the Web frontend. When the scientist signs in, he can access the forecasting tab by clicking on the TreePLE logo. He can then view all of the forecasts and their impact using the sustainability attributes. Moreover, the user can create a new forecast by selecting various trees to be in the report. 
 
