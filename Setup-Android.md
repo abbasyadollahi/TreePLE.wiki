@@ -23,7 +23,7 @@ bash deploy.sh
 
 #### or
 
-Copy APK from [here](../blob/master/app/build/outputs/release) and install manually on device.
+Copy APK from the path `TreePLE-Android/app/build/outputs/release` and install manually on device.
 
 ```bash
 cd app/build/outputs/release
