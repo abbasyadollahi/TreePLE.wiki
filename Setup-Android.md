@@ -14,7 +14,7 @@ gradle build
 ```
 
 ### Deploy
-Run deployment script.
+Run deployment [script](TreePLE-Android/deployment/deploy.sh).
 
 ```bash
 cd deployment/
@@ -23,8 +23,8 @@ bash deploy.sh
 
 #### or
 
+Copy APK from [here](app/build/outputs/release) and install manually on device.
+
 ```bash
 cd app/build/outputs/release
 ```
-
-Copy APK from here and install manually on device.
