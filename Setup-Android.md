@@ -1,9 +1,9 @@
 The process for building and deploying the Android mobile application is outlined on this page.
 
 ### Dependencies
-* Gradle
-* Android platform-tools
-* Optional but recommended: Android Studio
+* [Gradle](https://gradle.org/)
+* [Android Platform-tools](https://developer.android.com/studio/releases/platform-tools)
+* [Android Studio](https://developer.android.com/studio/) (optional)
 
 ### Build
 Build with gradle. Sign APK for release.
