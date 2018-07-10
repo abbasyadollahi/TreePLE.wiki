@@ -7,7 +7,7 @@ The process for building and deploying the backend service is outlined on this p
 **Note:** Users wishing to test the service can simply install the Spring plugin for Eclipse and run it that way.
 
 ### Build
-Build using [gradle](https://gradle.org/).
+Build using gradle.
 
 ```bash
 cd TreePLE-Spring/
