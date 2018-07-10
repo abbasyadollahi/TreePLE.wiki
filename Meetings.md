@@ -1,6 +1,6 @@
 This is a collection of all the meetings that Team 11 had over the course of the project.
 
-Individual meeting documents can be found on the git repository path [Documents/Meetings](../blob/master/Documents).
+Individual meeting documents can be found on the git repository path [Documents/Meetings](../blob/master/Documents/Meetings).
 
 ***
 
