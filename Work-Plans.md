@@ -5,21 +5,21 @@ For all the previous iterations of the Work Plan, they can be found in the [Docu
 ***
 
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/WP1.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/WP1.png" width="250">
 </p>
 
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/WP2.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/WP2.png" width="250">
 </p>
 
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/WP3.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/WP3.png" width="250">
 </p>
 
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/WP4.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/WP4.png" width="250">
 </p>
 
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/WP5.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/WP5.png" width="250">
 </p>
