@@ -4,7 +4,7 @@
    When the user first opens the TreePLE mobile application, the first screens he encounters is the login screen. He can either sign in if he already has an account, or he can register for one. Additionally, he can change his password. For the Web frontend, the user must click on the TreePLE logo to show the login and signup options. 
 
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Android/FirstScreen.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Android/FirstScreen.png" width="250">
 </p>
 
 ***
@@ -16,8 +16,8 @@
    The second screenshot shows the scientist registration menu. The scientist must create a username, a password, enter his postal code, and most importantly enter the access key only known to scientists.
 
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Android/SignUpResident.png" width="250">
-<img src="https://github.com/TreePLE/blob/master/Images/Android/SignUpScientist.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Android/SignUpResident.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Android/SignUpScientist.png" width="250">
 </p>
 
 ***
@@ -35,10 +35,6 @@
 * **User Password Reset**
 
    A user that has an account in the TreePLE system can change his password if he wishes. This extra features enables the user to feel in a more secure environment where identity theft is minimized. 
-
-<p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Web/ChangePass.png" width="250">
-</p>
 
 ***
 
@@ -67,7 +63,7 @@
    APK is signed for release and deployed to tomcat by [Jenkins](https://jenkins.io/), app can then query server and download to user's device for manual install. The user needs to simply click on the loading wheel, and the APK is downloaded on his device in the downloads folder. 
 
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Android/APK.png" width="250">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Android/APK.png" width="250">
 </p>
 
 * **Password Hashing**
@@ -77,10 +73,6 @@
 * **Create Species**
 
    Allows scientists to create new tree species. This feature only available for scientists to help populate the database with confirmed species. When planting a tree, the user chooses from a list of declared species stored in the database to prevent errors, duplicates, or lack of knowledge about tree species.
-
-<p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Web/CreateSpecies.png" width="250">
-</p>
 
 ## Web Frontend
 * **Frameworks**
@@ -104,5 +96,5 @@
    Created security certificates to allow the Web frontend to be served over HTTPS when running locally.
 
 <p align="center">
-<img src="https://github.com/TreePLE/blob/master/Images/Web/SSL.png">
+<img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/Web/SSL.png">
 </p>
