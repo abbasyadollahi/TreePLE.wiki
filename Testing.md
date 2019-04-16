@@ -3,7 +3,7 @@ Unit, integration, and system tests were performed as specified in [Deliverable 
  
 * **Unit Testing**
 
-   An abundance of unit test cases were written for our backend services, and, according to the coverage report provided in the image below, reaching a coverage of 55% for our main services. Due to time constraints, mainly the service class and the SQLite class were tested. We had also planned on using Mocha to perform unit tests on the web frontend, but again due to time constraints we settled for integration and system testing.  
+   An abundance of unit test cases were written for our backend services, and, according to the coverage report provided in the image below, reaching a coverage of 55% for our main services. Due to time constraints, mainly the service class and the PostgreSQL class were tested. We had also planned on using Mocha to perform unit tests on the web frontend, but again due to time constraints we settled for integration and system testing.  
 
 <p align="center">
 <img src="https://github.com/theGirrafish/TreePLE/blob/master/Images/CoverageReport.png" width="250">
