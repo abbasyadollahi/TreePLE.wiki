@@ -14,12 +14,4 @@ cd TreePLE-Spring/
 gradle build
 ```
 
-### Deploy
-Run deployment [script](../blob/master/TreePLE-Spring/deployment/deploy.sh).
-
-```bash
-cd deployment/
-bash deploy.sh
-```
-
-The backend service should now be running on port 8080.
+The backend service should now be running on port 8000.
