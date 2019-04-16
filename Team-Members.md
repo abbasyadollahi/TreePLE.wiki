@@ -13,7 +13,7 @@
 
 **Contact**
 
-[LinkedIn](https://www.linkedin.com/in/abbas-yadollahi-a0a353119/)
+[LinkedIn](https://www.linkedin.com/in/abbas-yadollahi/)
 
 [GitHub](https://github.com/theGirrafish)
 
