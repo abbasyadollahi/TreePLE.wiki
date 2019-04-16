@@ -4,7 +4,7 @@
 
 At its core, the TreePLE system allows a user to manage trees in an urban environment. It also enables calculation of important sustainability attributes and the creation of forecasts for what-if scenarios. 
 
-The system features a backend service for the main business logic, developed in Java using the [Spring](https://spring.io/) framework, with an [SQLite](https://www.sqlite.org/) database operating as the persistence layer. 
+The system features a backend service for the main business logic, developed in Java using the [Spring](https://spring.io/) framework, with an [PostgreSQL](https://www.postgresql.org/) database operating as the persistence layer. 
 
 This backend is integrated with both a native Android and Web-based frontend to enable users to interact with the system.
 
@@ -12,7 +12,7 @@ This backend is integrated with both a native Android and Web-based frontend to 
 
 ### Backend
 * [Spring](https://spring.io/)
-* [SQLite](https://www.sqlite.org/)
+* [PostgreSQL](https://www.postgresql.org/)
 * [BCrypt](https://en.wikipedia.org/wiki/Bcrypt)
 * [Google Maps API](https://developers.google.com/maps/)
 * [Umple](https://cruise.eecs.uottawa.ca/umple/)
