@@ -43,7 +43,7 @@
 ## Backend
 * **Database**
 
-   [SQLite](https://www.sqlite.org/) database for persistence layer.
+   [PostgreSQL](https://www.postgresql.org/) database for persistence layer.
 
 * **Password Hashing**
 
