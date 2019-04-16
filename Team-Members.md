@@ -7,7 +7,7 @@
 **Role**
 
 * Software developer for the Backend REST APIs and Services
-* Designed SQLite Database for Backend
+* Designed PostgreSQL Database for Backend
 * Web designer and programmer (UI/UX)
 * Developed test cases for Backend business logic methods
 
